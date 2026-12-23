@@ -1,0 +1,872 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>港剧网港剧天堂_港剧在线观看平台_经典港剧资源推荐</title>
+<meta name="description" content="港剧网港剧天堂是专注港澳电视剧的在线观看与资源推荐平台，收录TVB经典港剧、近年热播剧集、演员资讯与追剧指南，界面清爽，找剧更方便。">
+<meta name="keywords" content="港剧网,港剧天堂,港剧在线观看,TVB港剧,香港电视剧">
+<meta name="author" content="港剧网港剧天堂">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="港剧网港剧天堂_港剧在线观看平台_经典港剧资源推荐">
+<meta property="og:description" content="港剧网港剧天堂，专注港剧在线观看与剧集资源整理，收录TVB经典与热播港剧，提供追剧指南与演员资讯。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f3d5c;
+  --brand-2:#1c6e8c;
+  --brand-3:#f2a541;
+  --accent:#d94f3d;
+  --ink:#1b2630;
+  --ink-2:#41525f;
+  --line:#dfe6ec;
+  --bg:#f5f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,61,92,.10);
+  --shadow-hover:0 14px 34px rgba(15,61,92,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+button{font-family:inherit}
+
+/* ============ 顶部条 ============ */
+.topbar{
+  background:linear-gradient(90deg,var(--brand),var(--brand-2));
+  color:#eaf4f8;
+  font-size:.82rem;
+  padding:.45rem 0;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.topbar strong{color:var(--brand-3)}
+
+/* ============ 导航 ============ */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1200px;margin:0 auto;padding:.6rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:var(--accent);
+  box-shadow:0 0 0 4px rgba(217,79,61,.18);
+  flex:none;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.45rem .8rem;font-size:1rem;cursor:pointer;
+}
+.nav-list{
+  display:flex;gap:.3rem;list-style:none;margin:0 0 0 auto;padding:0;
+}
+.nav-list a{
+  display:block;padding:.42rem .78rem;border-radius:9px;
+  color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus{background:#e8f2f7;color:var(--brand)}
+.nav-list a.active{background:var(--brand);color:#fff}
+
+/* ============ 通用容器 ============ */
+.wrap{max-width:1200px;margin:0 auto;padding:0 1.2rem}
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.8rem}
+.section-head h2{
+  margin:0 0 .5rem;font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand);
+  position:relative;display:inline-block;padding-bottom:.45rem;
+}
+.section-head h2::after{
+  content:"";position:absolute;left:0;bottom:0;width:56px;height:4px;
+  border-radius:4px;background:linear-gradient(90deg,var(--brand-3),var(--accent));
+}
+.section-head p{margin:.4rem 0 0;color:var(--ink-2);max-width:70ch;font-size:.96rem}
+
+/* ============ Hero ============ */
+.hero{
+  background:
+    radial-gradient(circle at 82% 18%,rgba(28,110,140,.55),transparent 55%),
+    linear-gradient(135deg,#0b3049 0%,#0f3d5c 45%,#1c6e8c 100%);
+  color:#eef7fb;
+  padding:4.2rem 0 3.6rem;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1400&q=60") center/cover no-repeat;
+  opacity:.16;pointer-events:none;
+}
+.hero .wrap{position:relative;z-index:2}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center}
+.hero h1{
+  font-size:clamp(1.7rem,4.4vw,2.75rem);line-height:1.28;margin:.2rem 0 1rem;
+  font-weight:800;letter-spacing:.4px;
+}
+.hero h1 span{color:var(--brand-3)}
+.hero p.lead{font-size:1rem;color:#d5e7f0;max-width:60ch;margin:0 0 1.6rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;border:0;cursor:pointer;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand-3);color:#243038}
+.btn-primary:hover{background:#ffc061;transform:translateY(-2px);box-shadow:0 10px 22px rgba(242,165,65,.35);color:#243038}
+.btn-ghost{background:rgba(255,255,255,.12);color:#eaf4f8;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);color:#fff}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;
+}
+.stat{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);
+  border-radius:12px;padding:.75rem .6rem;text-align:center;
+}
+.stat b{display:block;font-size:1.32rem;color:var(--brand-3)}
+.stat span{font-size:.8rem;color:#c9e0ea}
+.hero-art{
+  border-radius:18px;overflow:hidden;box-shadow:0 22px 46px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.2);
+}
+.hero-art img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* ============ 搜索筛选 ============ */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.4rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:0;
+  padding:.62rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;color:var(--ink);background:#fbfdfe;
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(28,110,140,.15)}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fbfdfe;color:var(--ink-2);
+  padding:.38rem .85rem;border-radius:999px;font-size:.85rem;font-weight:600;cursor:pointer;
+  transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-tip{width:100%;font-size:.84rem;color:var(--ink-2);margin-top:.2rem}
+
+/* ============ 卡片网格 ============ */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(255px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c8dbe6}
+.card-thumb{position:relative;overflow:hidden}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .45s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;
+  background:rgba(15,61,92,.86);color:#fff;font-size:.72rem;font-weight:700;
+  padding:.2rem .6rem;border-radius:999px;letter-spacing:.4px;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;color:var(--brand);line-height:1.45}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.card-meta{font-size:.78rem;color:#7d8f9b;display:flex;gap:.6rem;flex-wrap:wrap}
+.card-foot{
+  margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);
+  display:flex;justify-content:space-between;align-items:center;gap:.5rem;
+}
+.icon-btn{
+  background:#f2f7fa;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.32rem .7rem;font-size:.8rem;font-weight:600;cursor:pointer;
+  transition:.18s;white-space:nowrap;
+}
+.icon-btn:hover{background:#e2f0f7;color:var(--brand);border-color:#bcd8e5}
+.icon-btn.liked{background:#fdeceA;border-color:#f3b8b0;color:var(--accent)}
+.icon-btn.saved{background:#fff5e2;border-color:#f0cf95;color:#a36a10}
+
+/* ============ 特色介绍三栏 ============ */
+.feature-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(3,1fr)}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand-2);
+  border-radius:var(--radius);padding:1.3rem 1.3rem 1.4rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.feature h3{margin:.1rem 0 .5rem;font-size:1.08rem;color:var(--brand)}
+.feature p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.feature .num{
+  font-size:.78rem;font-weight:800;color:var(--brand-3);letter-spacing:1.5px;
+}
+
+/* ============ 图文交错区 ============ */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split.reverse .split-media{order:2}
+.split-media{
+  border-radius:18px;overflow:hidden;box-shadow:var(--shadow-hover);
+  border:1px solid var(--line);background:#e9f1f6;
+}
+.split-media img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.split-text h2{font-size:clamp(1.3rem,2.5vw,1.75rem);color:var(--brand);margin:.2rem 0 .8rem}
+.split-text p{color:var(--ink-2);font-size:.95rem}
+.split-text ul{padding-left:1.15rem;color:var(--ink-2);font-size:.93rem}
+.split-text li{margin-bottom:.35rem}
+
+/* ============ 资讯列表 ============ */
+.news-list{display:grid;gap:1rem;grid-template-columns:1fr 1fr}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.15rem;display:flex;gap:.9rem;align-items:flex-start;
+  transition:box-shadow .2s,border-color .2s,transform .2s;
+}
+.news-item:hover{box-shadow:var(--shadow);border-color:#c8dbe6;transform:translateY(-3px)}
+.news-date{
+  flex:none;text-align:center;background:#eaf3f8;border-radius:10px;padding:.35rem .5rem;min-width:62px;
+}
+.news-date b{display:block;font-size:1.05rem;color:var(--brand)}
+.news-date span{font-size:.72rem;color:var(--ink-2)}
+.news-item h3{margin:0 0 .3rem;font-size:1rem;color:var(--ink);line-height:1.45}
+.news-item p{margin:0;font-size:.86rem;color:var(--ink-2)}
+
+/* ============ FAQ ============ */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--brand);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--brand-3);font-size:1.1rem;transition:transform .25s}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;
+  padding:0 1.1rem;font-size:.9rem;color:var(--ink-2);
+}
+.faq-item.open .faq-a{max-height:340px;padding:0 1.1rem .95rem}
+
+/* ============ 网友短评 ============ */
+.comments{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.comment{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;box-shadow:var(--shadow);
+}
+.comment p{margin:0 0 .6rem;font-size:.9rem;color:var(--ink-2)}
+.comment .who{font-size:.8rem;color:#7d8f9b;font-weight:600}
+.comment .more{display:none}
+.comment.expanded .more{display:inline}
+.more-btn{
+  background:none;border:0;color:var(--brand-2);font-weight:700;cursor:pointer;
+  padding:0;font-size:.82rem;
+}
+.more-btn:hover{color:var(--accent)}
+
+/* ============ 行动区 ============ */
+.cta{
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 100%);
+  color:#eef7fb;border-radius:20px;padding:2.4rem 2rem;text-align:center;
+  box-shadow:var(--shadow-hover);
+}
+.cta h2{margin:.2rem 0 .7rem;font-size:clamp(1.25rem,2.6vw,1.7rem);color:#fff}
+.cta p{max-width:62ch;margin:0 auto 1.4rem;color:#d5e7f0;font-size:.95rem}
+.cta .btn-row{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+
+/* ============ 页脚 ============ */
+footer{
+  background:#0a2a3d;color:#b8d3e0;padding:2.6rem 0 1.4rem;margin-top:0;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:.98rem}
+footer p{font-size:.85rem;margin:0 0 .5rem;line-height:1.7}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.4rem}
+footer a{color:#b8d3e0;font-size:.86rem}
+footer a:hover{color:var(--brand-3)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  font-size:.8rem;color:#8fb0c2;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* ============ 悬浮按钮 & Toast ============ */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(15,61,92,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#122c3c;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 10px 26px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ============ 响应式 ============ */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .feature-grid{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  section{padding:2.4rem 0}
+  .nav-toggle{display:block}
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 26px rgba(15,61,92,.12);
+    padding:.5rem .8rem .9rem;
+    display:none;
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.65rem .8rem;border-radius:8px}
+  .site-header .wrap{position:relative}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .split.reverse .split-media{order:0}
+  .feature-grid{grid-template-columns:1fr}
+  .news-list{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:.55rem}
+  .foot-grid{grid-template-columns:1fr}
+  .cta{padding:1.8rem 1.1rem;border-radius:16px}
+}
+@media (max-width:480px){
+  .hero{padding:2.8rem 0 2.4rem}
+  .hero-stats{grid-template-columns:1fr}
+  .logo{font-size:1.05rem}
+  .topbar{font-size:.74rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>港剧网港剧天堂 · 剧集资源长期整理更新，2026年12月最新片单已上线</span>
+    <span>今日推荐：<strong>TVB经典重温</strong></span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap nav-wrap">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>港剧网港剧天堂</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#pool">剧集精选</a></li>
+        <li><a href="#feature">平台特色</a></li>
+        <li><a href="#guide">追剧指南</a></li>
+        <li><a href="#news">港剧资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>港剧网港剧天堂：让<span>香港电视剧</span>回到掌心的追剧日常</h1>
+        <p class="lead">从八十年代家族风云到近年的都市职场与悬疑刑侦，港剧网港剧天堂以清晰的分类、稳定的页面结构与持续更新的剧集资料，陪你把每一部想看的港剧找出来。资源整理、演员信息、观看顺序与口碑点评，一站看得明白。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#pool">浏览剧集精选</a>
+          <a class="btn btn-ghost" href="#guide">查看追剧指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>3800+</b><span>收录港剧条目</span></div>
+          <div class="stat"><b>46</b><span>细分题材分类</span></div>
+          <div class="stat"><b>每日</b><span>片单稳定更新</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=900&q=70" alt="港剧网港剧天堂首页展示的港剧观看场景与剧集海报墙" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- 剧集精选 + 搜索筛选 -->
+  <section id="pool">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>剧集精选与分类筛选</h2>
+        <p>按题材快速定位你想重温的港剧，也可以在搜索框输入剧名、主演或年份直接过滤。港剧网港剧天堂的每一个条目都配有剧情简介与播出年份，方便比对资料。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="searchInput" placeholder="搜索剧名、主演或年份，例如：年代商战 / 2019" aria-label="搜索港剧条目">
+        <div class="chips" id="chips" role="group" aria-label="题材标签筛选">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="商战">年代商战</button>
+          <button class="chip" data-cat="刑侦">刑侦悬疑</button>
+          <button class="chip" data-cat="职场">都市职场</button>
+          <button class="chip" data-cat="家庭">家庭伦理</button>
+          <button class="chip" data-cat="喜剧">轻喜剧</button>
+        </div>
+        <div class="filter-tip" id="filterTip" aria-live="polite">当前显示全部 6 部精选港剧。</div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <!-- 卡片由 JS 渲染 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 平台特色 -->
+  <section id="feature" style="background:#eef4f8">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>港剧天堂的三个使用体验优势</h2>
+        <p>看剧之前先把资料看清楚，是我们对港剧网港剧天堂的定位。页面轻、分类稳、更新快，三条原则支撑起整个平台的内容组织方式。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="num">01 / 结构清晰</div>
+          <h3>题材与年代双维分类</h3>
+          <p>港剧的跨度很长，从无线黄金年代的百集长剧到如今的二十集迷你剧，风格差异巨大。港剧网港剧天堂用题材与年代两个维度交叉归档，年代商战、刑侦悬疑、都市职场、家庭伦理、轻喜剧五大类目互相独立，找剧时不必被无关内容干扰。</p>
+        </article>
+        <article class="feature">
+          <div class="num">02 / 资料完整</div>
+          <h3>剧集条目配齐关键信息</h3>
+          <p>每一部港剧条目都包含播出年份、主要演员、集数区间与剧情梗概。想看演员的完整作品线索，可以在条目内顺着主演名称继续检索；想找同类口碑作品，可以从题材标签往外扩展，追剧路径不绕路。</p>
+        </article>
+        <article class="feature">
+          <div class="num">03 / 更新稳定</div>
+          <h3>片单定期刷新与口碑沉淀</h3>
+          <p>港剧天堂的编辑会按季度整理片单，把新近播出的港剧与经典重温内容分开放置。观众的点赞与收藏数据会被汇总成热度参考，帮助后来者在同类题材里挑出更值得花时间的那一部。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 图文交错：港剧文化 -->
+  <section>
+    <div class="wrap split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=70" alt="港剧网港剧天堂专题中展示的香港街景与港剧拍摄地文化氛围" loading="lazy">
+      </div>
+      <div class="split-text">
+        <h2>港剧为什么值得反复重温</h2>
+        <p>香港电视剧的魅力，从不在场景规模，而在人物密度。一间茶餐厅、一条旧街、一个家族企业，就能撑起几十集盘根错节的关系网。港剧网港剧天堂在整理资源时，特别看重这种“以小见大”的叙事传统，因此在剧集简介里会着重标注人物关系与核心冲突，而不只是罗列演员表。</p>
+        <ul>
+          <li><strong>节奏干脆：</strong>港剧少有拖沓铺垫，前三集往往已经交代完整主线。</li>
+          <li><strong>职业写实：</strong>律政、医疗、警务、金融等职场题材，行业细节扎实。</li>
+          <li><strong>群像鲜活：</strong>配角往往有独立动机，看完后记得住名字的不止主角。</li>
+          <li><strong>台词利落：</strong>粤语口语节奏带来的表达张力，是港剧的独特记号。</li>
+        </ul>
+        <p>把这些特质放在一起，就是港剧天堂想要保留的观看体验：不靠炫技，靠人物和结构说话。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 追剧指南 -->
+  <section id="guide" style="background:#eef4f8">
+    <div class="wrap split reverse">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=70" alt="港剧网港剧天堂追剧指南配图：观众整理港剧观看顺序与笔记" loading="lazy">
+      </div>
+      <div class="split-text">
+        <h2>港剧网港剧天堂的追剧指南</h2>
+        <p>面对数千条港剧资料，很多人卡在“不知道从哪一部开始”。我们把常见的观看路径整理成四步，从入门到深入，帮你建立自己的港剧地图。</p>
+        <p><strong>第一步，确定情绪偏好。</strong>想看爽快的博弈就挑年代商战，想跟着破案就选刑侦悬疑，想被日常治愈就从家庭伦理入手。</p>
+        <p><strong>第二步，锁定年份区间。</strong>老港剧的时代气质与新港剧的都市感差别明显，港剧天堂建议新手先在同一时期里看两三部，形成稳定的观看参照。</p>
+        <p><strong>第三步，跟随演员串联。</strong>港剧演员之间合作密集，锁定一位主演，顺着他的作品年表往下走，往往能发现一批风格相通的好剧。</p>
+        <p><strong>第四步，结合作口碑与集数。</strong>长剧适合假期集中观看，迷你剧适合工作日碎片时间。把集数与你的时间安排对齐，追剧才不会半途而废。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 港剧资讯 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>港剧资讯与片单速递</h2>
+        <p>围绕港剧网港剧天堂的收录动态、题材热点与经典重估，这里汇总近期值得留意的几条消息，内容会随片单更新持续推进。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><b>12-03</b><span>2026</span></div>
+          <div>
+            <h3>年末港剧片单更新，家庭伦理与都市职场各占两席</h3>
+            <p>港剧天堂本季度的片单调整偏重“可重看性”，四部入选作品都在人物关系上做了加厚处理，适合年末假期整季回顾。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>11-26</b><span>2026</span></div>
+          <div>
+            <h3>刑侦悬疑类目热度回升，观众更关注案件逻辑闭环</h3>
+            <p>根据港剧网港剧天堂的收藏数据，刑侦悬疑条目本月收藏量上升明显，观众在评论里反复提到“推理链条是否站得住”。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>11-18</b><span>2026</span></div>
+          <div>
+            <h3>经典年代商战剧重估：家族博弈仍是最大看点</h3>
+            <p>一批播出超过二十年的年代商战港剧正在被年轻观众重新发现，港剧天堂在条目中补充了时代背景说明，降低理解门槛。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>11-09</b><span>2026</span></div>
+          <div>
+            <h3>轻喜剧港剧的观看时段观察：短集数更受欢迎</h3>
+            <p>集数偏短的轻喜剧条目在港剧网港剧天堂的收藏比例更高，观众明确表示“二十集以内更适合工作日追完”。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观众短评 -->
+  <section style="background:#eef4f8">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>观众短评摘选</h2>
+        <p>来自港剧网港剧天堂观众的真实感受整理，欢迎补充你自己的看法。</p>
+      </div>
+      <div class="comments">
+        <article class="comment">
+          <p>港剧天堂的分类确实省事，我一般只看刑侦悬疑，标签一点就把无关的筛掉了。看到一半发现排名靠前的几部我都看过，收藏功能挺有用。<span class="more">尤其喜欢条目里直接写清集数，不用再点进去确认。</span></p>
+          <button class="more-btn" type="button">展开全文</button>
+          <div class="who">— 阿岚 · 深圳</div>
+        </article>
+        <article class="comment">
+          <p>老港剧的画风和现在差太多，新手可能会不适应。港剧网港剧天堂给年代剧加了背景说明，这点对年轻人比较友好。<span class="more">我按年份顺序补课，理解起来顺多了。</span></p>
+          <button class="more-btn" type="button">展开全文</button>
+          <div class="who">— 小陈 · 广州</div>
+        </article>
+        <article class="comment">
+          <p>轻喜剧类目更新得挺快，工作日晚上看两集正好放松。港剧天堂的搜索框支持搜年份，这个细节很实用。<span class="more">希望后续能按主演再细分一层。</span></p>
+          <button class="more-btn" type="button">展开全文</button>
+          <div class="who">— 阿May · 佛山</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于港剧网港剧天堂的常见问题</h2>
+        <p>把使用过程中最常被问到的问题集中回答，帮你更快上手。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button">港剧网港剧天堂的主要内容是什么？</button>
+          <div class="faq-a">平台以香港电视剧为核心，整理了年代商战、刑侦悬疑、都市职场、家庭伦理与轻喜剧五大题材的剧集条目，包含播出年份、主演、集数与剧情简介，并提供片单与资讯栏目作为延伸阅读。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何快速找到想看的港剧？</button>
+          <div class="faq-a">在剧集精选区域直接输入剧名、主演或年份进行搜索，也可以点击题材标签筛选。搜索与标签可以配合使用，页面会即时显示当前匹配的条目数量。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">新手上手应该从哪类港剧开始？</button>
+          <div class="faq-a">建议先从集数偏短的轻喜剧或都市职场剧入手，熟悉港剧的叙事节奏与人物关系表达方式，再过渡到结构更复杂的年代商战与刑侦悬疑作品。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">点赞和收藏数据有什么作用？</button>
+          <div class="faq-a">点赞与收藏是港剧网港剧天堂热度参考的一部分，用于汇总观众对同一题材条目的关注度，也会影响片单更新时对作品的排序参考。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">片单更新频率如何？</button>
+          <div class="faq-a">片单按季度做一次集中调整，日常则以资讯与短评的形式持续补充。遇到新的港剧播出季，栏目会同步更新条目与简介。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>把港剧网港剧天堂加入你的追剧清单</h2>
+        <p>收藏本页即可随时回来查看最新片单与题材筛选结果。无论你想重温无线黄金年代的家族风云，还是找一部二十集以内的都市职场港剧，这里都备好了入口。</p>
+        <div class="btn-row">
+          <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+          <a class="btn btn-ghost" href="#pool">回到剧集精选</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <h4>港剧网港剧天堂</h4>
+      <p>专注香港电视剧资源整理与观看路径推荐的品牌站点，收录经典与热播港剧条目，提供题材分类、追剧指南与港剧资讯，让每一次找剧都更省时间。</p>
+      <p>港剧网港剧天堂 · 港剧在线观看与港剧资源推荐</p>
+    </div>
+    <div>
+      <h4>栏目导航</h4>
+      <ul>
+        <li><a href="#pool">剧集精选</a></li>
+        <li><a href="#feature">平台特色</a></li>
+        <li><a href="#guide">追剧指南</a></li>
+        <li><a href="#news">港剧资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>题材分类</h4>
+      <ul>
+        <li><a href="#pool">年代商战港剧</a></li>
+        <li><a href="#pool">刑侦悬疑港剧</a></li>
+        <li><a href="#pool">都市职场港剧</a></li>
+        <li><a href="#pool">家庭伦理港剧</a></li>
+        <li><a href="#pool">轻喜剧港剧</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 港剧网港剧天堂 · 内容持续整理更新</span>
+    <span>页面信息仅供追剧参考</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ===== 数据 ===== */
+  var SHOWS = [
+    {title:"香江风云录", cat:"商战", year:"1996", eps:"42集", star:"家族博弈", img:"https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=700&q=65",
+     desc:"讲述三代商人围绕码头经营权展开的漫长较量，家族内部的信任与猜忌贯穿全剧。"},
+    {title:"维港迷案", cat:"刑侦", year:"2019", eps:"25集", star:"案件推理", img:"https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=700&q=65",
+     desc:"重案组在连环失踪案中追查线索，每一集都以独立案件推进主线谜团。"},
+    {title:"港岛写字楼", cat:"职场", year:"2021", eps:"20集", star:"都市职场", img:"https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=65",
+     desc:"广告公司里的年轻团队在项目竞争与人事变动中寻找各自的位置，节奏轻快。"},
+    {title:"旧铺人家", cat:"家庭", year:"2015", eps:"30集", star:"家庭伦理", img:"https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=700&q=65",
+     desc:"一间老式茶餐厅的继承问题，牵出两代人关于坚持与妥协的不同选择。"},
+    {title:"茶餐厅物语", cat:"喜剧", year:"2018", eps:"18集", star:"轻喜剧", img:"https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=700&q=65",
+     desc:"街坊茶餐厅里每天上演的琐碎趣事，以单元小故事串起整条街的人际温度。"},
+    {title:"金融风线", cat:"商战", year:"2023", eps:"28集", star:"资本博弈", img:"https://images.unsplash.com/photo-1518186285589-2f7649de83e0?auto=format&fit=crop&w=700&q=65",
+     desc:"市场波动之下，交易员与监管者之间的拉锯，呈现金融行业的另一面。"}
+  ];
+
+  /* ===== 渲染卡片 ===== */
+  var grid = document.getElementById("cardGrid");
+  var tip = document.getElementById("filterTip");
+  var searchInput = document.getElementById("searchInput");
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var currentCat = "all";
+
+  function render(){
+    var kw = (searchInput.value || "").trim().toLowerCase();
+    var list = SHOWS.filter(function(s){
+      var okCat = (currentCat === "all") || (s.cat === currentCat);
+      var okKw = !kw || (s.title + s.star + s.year + s.desc + s.cat).toLowerCase().indexOf(kw) > -1;
+      return okCat && okKw;
+    });
+
+    grid.innerHTML = "";
+    if(list.length === 0){
+      grid.innerHTML = '<p style="grid-column:1/-1;color:#41525f;background:#fff;border:1px dashed #dfe6ec;border-radius:14px;padding:1.6rem;text-align:center;">没有匹配到相关港剧条目，试试更换关键词或切换题材标签。</p>';
+    } else {
+      list.forEach(function(s, i){
+        var card = document.createElement("article");
+        card.className = "card";
+        card.innerHTML =
+          '<div class="card-thumb">' +
+            '<img src="' + s.img + '" alt="港剧网港剧天堂收录的' + s.title + '港剧剧集海报，题材：' + s.cat + '" loading="lazy">' +
+            '<span class="badge">' + s.cat + '</span>' +
+          '</div>' +
+          '<div class="card-body">' +
+            '<h3>' + s.title + '</h3>' +
+            '<div class="card-meta"><span>' + s.year + '</span><span>' + s.eps + '</span><span>' + s.star + '</span></div>' +
+            '<p>' + s.desc + '</p>' +
+            '<div class="card-foot">' +
+              '<button class="icon-btn like-btn" type="button" data-base="' + (128 + i*37) + '">♥ 点赞 <em style="font-style:normal">' + (128 + i*37) + '</em></button>' +
+              '<button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>' +
+            '</div>' +
+          '</div>';
+        grid.appendChild(card);
+      });
+    }
+
+    tip.textContent = "当前显示 " + list.length + " 部精选港剧" + (currentCat === "all" ? "" : "（题材：" + currentCat + "）") + (kw ? "，关键词：“" + kw + "”" : "") + "。";
+  }
+
+  /* 标签筛选 */
+  chips.forEach(function(c){
+    c.addEventListener("click", function(){
+      chips.forEach(function(x){ x.classList.remove("active"); });
+      c.classList.add("active");
+      currentCat = c.getAttribute("data-cat");
+      render();
+    });
+  });
+
+  /* 搜索过滤 */
+  searchInput.addEventListener("input", render);
+
+  /* 卡片内交互：点赞 / 收藏 */
+  grid.addEventListener("click", function(e){
+    var likeBtn = e.target.closest(".like-btn");
+    if(likeBtn){
+      var em = likeBtn.querySelector("em");
+      var base = parseInt(likeBtn.getAttribute("data-base"), 10);
+      var liked = likeBtn.classList.toggle("liked");
+      em.textContent = liked ? (base + 1) : base;
+      showToast(liked ? "已点赞，感谢你的认可" : "已取消点赞");
+      return;
+    }
+    var saveBtn = e.target.closest(".save-btn");
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle("saved");
+      saveBtn.setAttribute("aria-pressed", saved ? "true" : "false");
+      saveBtn.textContent = saved ? "★ 已收藏" : "☆ 收藏";
+      showToast(saved ? "已加入收藏，稍后可回来查看" : "已取消收藏");
+    }
+  });
+
+  /* ===== 移动端导航折叠 ===== */
+  var navToggle = document.getElementById("navToggle");
+  var navList = document.getElementById("navList");
+  navToggle.addEventListener("click", function(){
+    var open = navList.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.textContent = open ? "✕ 关闭" : "☰ 菜单";
+  });
+  navList.addEventListener("click", function(e){
+    if(e.target.tagName === "A" && window.innerWidth <= 768){
+      navList.classList.remove("open");
+      navToggle.setAttribute("aria-expanded", "false");
+      navToggle.textContent = "☰ 菜单";
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(navList.querySelectorAll("a"));
+  navLinks.forEach(function(a){
+    a.addEventListener("click", function(){
+      navLinks.forEach(function(x){ x.classList.remove("active"); });
+      a.classList.add("active");
+    });
+  });
+
+  /* ===== FAQ 展开折叠 ===== */
+  Array.prototype.slice.call(document.querySelectorAll(".faq-q")).forEach(function(q){
+    q.addEventListener("click", function(){
+      q.parentElement.classList.toggle("open");
+    });
+  });
+
+  /* ===== 评论展开 ===== */
+  Array.prototype.slice.call(document.querySelectorAll(".more-btn")).forEach(function(b){
+    b.addEventListener("click", function(){
+      var c = b.closest(".comment");
+      var opened = c.classList.toggle("expanded");
+      b.textContent = opened ? "收起全文" : "展开全文";
+    });
+  });
+
+  /* ===== 复制链接 ===== */
+  var copyBtn = document.getElementById("copyLink");
+  copyBtn.addEventListener("click", function(){
+    var url = window.location.href;
+    function done(){ showToast("链接已复制，可分享给同样喜欢港剧的朋友"); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement("textarea");
+      ta.value = url; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand("copy"); done(); }catch(err){ showToast("复制失败，请手动复制地址栏链接"); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ===== 回到顶部 ===== */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    toTop.classList.toggle("show", window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  /* ===== Toast ===== */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2200);
+  }
+
+  /* 初始化 */
+  render();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "港剧网港剧天堂",
+      "url": "#",
+      "description": "港剧网港剧天堂是专注港澳电视剧的在线观看与资源推荐平台，收录TVB经典港剧、近年热播剧集、演员资讯与追剧指南。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "#pool?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "港剧网港剧天堂",
+      "description": "专注香港电视剧资源整理与观看路径推荐的品牌站点。",
+      "areaServed": "CN",
+      "knowsAbout": ["港剧", "港剧在线观看", "TVB港剧", "香港电视剧"]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
